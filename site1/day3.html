@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captures</title>
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="logo">
+                <h1 class="logo-text">AstroNDS</h1>
+                <img src="IMG_20240317_101040_386.jpg" alt="Logo" class="logo-img">
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="day2.html">Home</a></li>
+                    <li><a href="camara.html">Camera</a></li>
+                    <li><a href="https://www.youtube.com/@AstroNDS_by_shresth">Youbube</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="content">
+            <p class="content-text">2024 Captures</p>
+            <div class="c23">
+                <p class="c23-text">C/2023 A3</p>
+                <img src="png.png" alt="c23" class="c23-img">
+                </div>
+                <div class="m31">
+                    <p class="m31-text">Andromeda</p>
+                    <img src="andromeda.png" alt="m31" class="m31-img">
+                </div>
+                <div class="orion">
+                    <p class="orion-text">December 2024</p>
+                    <img src="edit.png" alt="orion" class="orion-img">
+                </div>
+        </div>
+    </div>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+            background: fixed;
+        }
+        p{
+            font-size: 30px;
+            font-weight: 600;
+            color: white;
+            transition: color 0.3s ease;
+        }
+        p:hover{
+            color: #ff7200;
+            text-shadow: 0 0 5px #00aeff;
+        }
+        .orion{
+            width:700px;
+            height: 700px;
+            position: relative;
+            top:-70%;
+            left: 60%;
+            transform: translate(-50%, -50%);
+        }
+        .orion-text{
+            color: white;
+            font-size: 30px;
+            font-weight: 600;
+            position: relative;
+            top:7%;
+            left: 20%;
+        }
+        .orion-img{
+            width: 600px;
+            height: 600px;
+            object-fit: cover;
+            position: relative;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .m31{
+            width: 300px;
+            height: 500px;
+            position: relative;
+            top:0%;
+            left: 30%;
+            transform: translate(-50%, -50%);
+        }
+        .m31-text{
+            color: white;
+            font-size: 30px;
+            font-weight: 600;
+            position: relative;
+            top: 1%;
+        }
+        .m31-img{
+            width: 300px;
+            height: 500px;
+            object-fit: cover;
+        }
+        .c23-text{
+            color: white;
+            font-size: 30px;
+            font-weight: 600;
+            position: relative;
+            top:1%;
+        }
+        .c23{
+            width: 301px;
+            height:331px;
+            position: relative;
+            top:35%;
+            left:10%;
+            transform: translate(-50%, -50%);
+        }
+        .c23-img{
+            width: 300px;
+            height: 300px;
+            position: relative;
+            top:50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .content{
+            width: 100%;
+            height: 79%;
+            border: 1px solid rgb(0, 0, 0);
+            gap: 40px;
+        }
+        .content-text{
+            align-items: center;
+            width:350px;
+            height:51px;
+            color: white;
+            font-size: 50px;
+            font-weight: 600;
+            position: relative;
+            top: 10%;
+            left: 5%;
+            transition: color 0.3s ease;
+        }
+        .content-text:hover{
+            color: #ff7200;
+            text-shadow: 0 0 5px #00aeff;
+        }
+        .logo-text{
+            width: 165px;
+            color: white;
+            font-size: 50px;
+            font-weight: 600;
+            position: relative;
+            top: 45%;
+            left: 50%;
+            transition: color 0.3s ease;
+        }
+        .logo-text:hover{
+            color: #ff7200;
+            text-shadow: 0 0 5px #00aeff;
+        }
+
+
+        .main{
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8)50%, rgba(0, 0, 0, 0.8)50%), url(backiee-296745.jpg);
+            background-size: cover;
+            background-position: center;
+        }
+        .navbar{
+            width: 100%;
+            height: 190px;
+            margin:0px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.2)30%, rgba(0, 0, 0, 0.1)50%)
+        }
+        .logo{
+            width: 500px;
+            float: left;
+            height: 170px;
+
+        }
+        .logo-img{
+       width:170px;
+       height: 170px;
+       border-radius: 50%;
+       object-fit: cover;
+       border: 3px solid rgba(255, 255, 255, 0.3);
+       box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+       transition: transform 0.3s ease;
+       position: relative;
+       top: -25%;
+       left: 10%;
+
+        }
+        .logo-img:hover{
+            transform: scale(1.1);
+        }
+        .menu{
+            width: 400px;
+        height: 70px;
+        position: relative;
+        right: -60%;
+        bottom: -50%;
+        transform: translate(-50%, -50%);
+
+        }
+        ul{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        ul li{
+            list-style: none;
+            margin: 0 20px;
+            display: inline-block;
+            font-size: 40px;
+            
+        }
+        ul li a{
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            
+        }
+        ul li a:hover{
+            color: #ff7200;
+            text-shadow: 0 0 5px #00aeff;
+        }
+        
+    </style>
+</body>
+</html>
